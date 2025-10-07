@@ -5,7 +5,7 @@ Portfolio website built with HTML, CSS, and JavaScript.
 ## Description
 This is a personal portfolio with three main sections:
 - About Me – information about me
-- Projects – showcase of my projects
+- Projects – link to see my projects on GitHub
 - Contact – ways to get in touch with me
 
 ## Technologies

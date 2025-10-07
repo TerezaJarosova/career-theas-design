@@ -5,24 +5,90 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Career | Thèa's Design</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="shortcut icon" href="./img/favicon.png" type="image/png">
 </head>
 
 <body>
     <header>
-        <nav>
-            <ul>
-                <li><a href="#" data-scroll=".about-me">O mně</a></li>
-                <li><a href="#" data-scroll=".projects">Projekty</a></li>
-                <li><a href="#" data-scroll=".contact">Kontakt</a></li>
-            </ul>
-        </nav>
+        <!-- Navigační lišta -->
+        <div class="nav-bar-wrapper">  
+            <div class="nav-bar row">
+                <div id="logo">
+                    <img src="img/logo.svg" alt="Přejít na domovskou stránku Thèa's Design">
+                </div>
+                <nav>
+                    <ul>
+                        <li><a href="#" data-scroll=".about-me">O mně</a></li>
+                        <li><a href="#" data-scroll=".projects">Projekty</a></li>
+                        <li><a href="#" data-scroll=".contact" class="nav-bar-contact">Kontakt</a></li>
+                    </ul>
+
+                    <!-- Hamburger menu pro mobilní zobrazení -->
+                    <button class="mobile-menu-toggle"><img src="img/burger-icon.png" alt="Otevřít menu"></button>
+                </nav>
+            </div>
+        </div>
+        
+        <!-- Úvod a tlačítka CV a GitHub -->
+        <div class="header-text row">
+            <h1>Jsem Thèa a hledám pozici<br>
+                junior front-end web developera,<br>
+                designéra, kodéra nebo testera</h1>
+            <p>Pracuji s HTML, CSS, Tailwind, SCSS a JavaScriptem a své dovednosti <br> postupně rozšiřuji při tvorbě funkčních a vizuálně atraktivních projektů</p>
+            <div class="inline">
+                <a href="files/TJ CV CZ.pdf" download="Tereza_Jarosova_CV.pdf" class="btn btn-full">Stáhnout CV</a>
+                <a href="https://github.com/TerezaJarosova?tab=repositories" target="_blank" class="btn btn-empty">GitHub</a>
+            </div>
+            <div class="email">
+                <img src="img/email.png" alt="e-mail logo"/>
+                <a class="email-address" href="#"></a>
+            </div>
+        </div>
     </header>
+
     <main>
-        <section class="about-me"></section>
-        <section class="projects"></section>
-        <section class="contact"></section>
+        <!-- Sekce O mně -->
+        <section class="about-me row">
+            <h2>Kdo jsem</h2>
+            <div class="grid col-2 about-me-cards">
+                <p class="card right">Ke kódování a programování mě přivedli, jak už to bývá, kamarádi. Ze zvědavosti jsem začala procházet různé kurzy a výuková videa a natolik mě to zaujalo, že jsem si zanedlouho zaplatilia akreditovaný rekvalifikační kurz. Od jeho absolvování je pro mne tato činnost koníčkem. Motivuje mě tvořit něco hodnotného a naplňuje mě vidět za sebou dobře odvedenou práci</p>
+                <img class="card" src="img/matrix.jpg" alt="obrázek s motivem matrix">
+                <img class="card" src="img/happy-team.jpg" alt="karta konceptu">
+                <p class="card left" >Mám za sebou bohaté, různorodé a zároveň dlouhodobé, pracovní zkušenosti, díky nimž jsem se naučila rychle se přizpůsobit novým situacím a osvojit si, co je právě potřeba. Osvojené soft skills jako organizace práce, vedení týmu, time mangement a asertivní komunikace mi umožňují úspěšně spolupracovat a realizovat projekty</p>
+            </div>
+        </section>
+
+        <!-- Sekce projekty -->
+        <section class="grid col-1 projects row">
+            <h2>Ukázky práce</h2>
+            <div class="info">Pro přehlednost jsou projekty k nahlédnutí v jednotlivých repozitářích na GitHubu</div>
+            <img src="img/arrow.png" alt="šipka k odkazu na GitHub">
+            <div class="btn-github">
+                    <a href="https://github.com/TerezaJarosova?tab=repositories" target="_blank" class="btn btn-full btn-where-to-find-me">GitHub</a>
+            </div>
+        </section>
+
+        <!-- Sekce kontakt -->
+        <section class="contact row">
+            <h2>Kde mě ještě najdete</h2>
+            <!-- Odkazy kde mě najdete -->
+            <div class="grid col-4 where-to-find-me">
+                <a href="files/TJ CV CZ.pdf" download="Tereza_Jarosova_CV.pdf" class="first btn btn-full btn-where-to-find-me">Stáhnout CV</a>
+                <div class="down">
+                    <a href="https://www.linkedin.com/in/theresa-jarosova/" target="_blank" class="btn btn-full btn-where-to-find-me">LinkedIn</a>
+                </div>
+                <a href="#" class="email-address btn btn-full btn-where-to-find-me"></a>
+                <div class="down">
+                    <a href="https://www.theas.design" target="_blank" class="btn btn-full btn-where-to-find-me">www.theas.design</a>
+                </div>
+            </div>
+        </section>
     </main>
-    <footer></footer>
+
+    <footer>
+        Copyright &copy; 2025 Thèa's Design. Všechna&nbsp;práva vyhrazena.
+    </footer>
+    
     <script src="js/main.js"></script>
 </body>
 </html>
