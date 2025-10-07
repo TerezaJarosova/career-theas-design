@@ -1,21 +1,28 @@
 # Career | Thèa's Design
 
-Portfolio website built with HTML, CSS, and JavaScript.
+Portfolio website built with **HTML**, **CSS**, and **JavaScript**.
 
 ## Description
-This is a personal portfolio with three main sections:
-- About Me – information about me
-- Projects – link to see my projects on GitHub
-- Contact – ways to get in touch with me
+This is my personal portfolio showcasing my skills in front-end development and web design.  
+The website includes three main sections:
+- **About Me** – short personal introduction  
+- **Projects** – button linking to my GitHub repositories  
+- **Contact** – links to my LinkedIn, email, CV, and personal website  
 
 ## Technologies
-- HTML
-- CSS
-- JavaScript
+- HTML5  
+- CSS3 (custom grid & responsive media queries)  
+- JavaScript (UX interactivity and email protection)
+
+## Features
+- Responsive layout for all devices  
+- Interactive navigation and smooth scrolling  
+- Automatic email generation to prevent spam  
+- SEO & Open Graph (OG) meta tags for better visibility and sharing
 
 ## Running the Project
-1. Locally: open `index.html` in your browser
-2. Online: [career.theas.design](https://career.theas.design)
+1. **Locally:** open `index.html` in your browser  
+2. **Online:** [career.theas.design](https://career.theas.design)
 
 ## Contact
-See my work and contact on [career.theas.design](https://career.theas.design)
+See my work and get in touch via [career.theas.design](https://career.theas.design)
