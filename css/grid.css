@@ -1,0 +1,27 @@
+/* Grid base */
+.grid {
+  display: grid;
+  gap: 1rem;
+
+  /* Vycentrovat buňky uvnitř gridu */
+  justify-items: center;
+  align-items: center;
+
+  /* Vycentrovat celý grid, pokud má volné místo */
+  justify-content: center;
+  align-content: center;
+}
+
+/* Sloupce používané v HTML */
+.col-1 { grid-template-columns: repeat(1, 1fr); }
+.col-2 { grid-template-columns: repeat(2, 1fr); }
+.col-4 { grid-template-columns: repeat(4, 1fr); }
+
+/* Automatické zalamování */
+.auto-fit-min-200 {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+.auto-fit-min-300 {
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
